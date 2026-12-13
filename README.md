@@ -23,6 +23,8 @@ To install the current GitHub version, run `remotes::install_github("SATVILab/Da
 Run `help("data_tidy_risk6", package = "DataTidyACSRISK6")` for the
 variables and provenance. The preparation script is `rmd/data_tidy_risk6.Rmd`.
 
+We thank the University of Cape Town, Mark Hatherill and Thomas J. Scriba for their contributions.
+
 This package and its bundled dataset are licensed under
 [Creative Commons Attribution 4.0 International](LICENSE.md).
 Credit SATVILab and the ACS investigators, link to [the package](https://github.com/SATVILab/DataTidyACSRISK6)
