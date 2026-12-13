@@ -6,3 +6,5 @@
 ^output
 ^docs
 ^LICENSE\.md$
+^AGENTS\.md$
+^\.agents$
