@@ -3,8 +3,9 @@ Title: Make ACS RISK6 data available
 Version: 1.0.0
 Authors@R: 
     person("Miguel", "Rodo", , "rdxmig002@myuct.ac.za", role = c("aut", "cre"))
-Description: Takes RISK6 data from TuberculomicsCompendium
-    and outputs it as `data_tidy_risk6.
+Description: Provides RISK6 scores for participants in the Adolescent
+    Cohort Study (ACS), prepared in FredHutch/TuberculomicsCompendium
+    and distributed as the data_tidy_risk6 dataset.
 License: CC BY 4.0
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)

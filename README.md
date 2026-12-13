@@ -1,27 +1,29 @@
-
 # DataTidyACSRISK6
 
-The goal of DataTidyACSRISK6 is to make the ACS RISK6 data available.
-
-The processing is actually performed in `FredHutch/TuberculomicsCompendium`, but that package is at present restricted to Tuberculomics members and so we make available the RISK6 dataset from there here for in-SATVI use.
+The package provides `data_tidy_risk6`, RISK6 scores for participants in
+the Adolescent Cohort Study (ACS). SATVILab distributes these processed
+scores publicly. Installing this package does not require access to the
+`FredHutch/TuberculomicsCompendium` project that prepared them.
 
 ## Installation
 
-To install the latest version of `DataTidyACSRISK6` from [GitHub](https://github.com/), run the following:
+Once the package appears in the [SATVILab R-universe](https://satvilab.r-universe.dev/packages),
+install it from R with the following command.
 
-``` r
-if (!requireNamespace("remotes", quietly = TRUE)) install.packages("remotes")
-remotes::install_github("SATVILab/DataTidyACSRISK6")
+```r
+install.packages("DataTidyACSRISK6", repos = c(
+  "https://satvilab.r-universe.dev", "https://cloud.r-project.org"
+))
 ```
 
-## Data sets
+To install the current GitHub version, run `remotes::install_github("SATVILab/DataTidyACSRISK6")`.
 
-|Dataset         |Description      |
-|:---------------|:----------------|
-|data_tidy_risk6 |ACS RISK6 scores |
+## Data and attribution
 
-Run `?DataTidyACSRISK6::data_tidy_risk6` for documentation. 
+Run `help("data_tidy_risk6", package = "DataTidyACSRISK6")` for the
+variables and provenance. The preparation script is `rmd/data_tidy_risk6.Rmd`.
 
-## Project structure
-
-The data are processed using `rmd/data_tidy_risk6.Rmd`. The data, in `rda` and `csv` formates, are saved to `output/`, as well as a package tarball.
+This package and its bundled dataset are licensed under
+[Creative Commons Attribution 4.0 International](LICENSE.md).
+Credit SATVILab and the ACS investigators, link to [the package](https://github.com/SATVILab/DataTidyACSRISK6)
+and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and indicate any changes.
