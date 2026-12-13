@@ -13,14 +13,13 @@ a \code{data.frame} containing the following fields:
 }
 }
 \source{
-The data comes from the the SATVI lab
+The data comes from the SATVI lab
 via the FredHutch/TuberculomicsCompendium package.
 }
 \description{
 RISK6 scores for ACS participants.
 }
 \details{
-The correlates of risk 11 gene signature for the ACS cohort.
+RISK6 is a six-gene score between zero and one.
 
-If a sample is missing the 6 gene or 11 gene score, it is likely that the assay failed QC. The assays for the 11 and 6 gene scores were run separately.
 }
